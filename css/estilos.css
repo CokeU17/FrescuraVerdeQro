@@ -1,0 +1,44 @@
+:root {
+	--verde-claro: #8fcf6e;
+	--fondo-suave: #e9f4ea;
+	--texto-primario: #2f3b33;
+}
+
+html, body {
+	height: 100%;
+	margin: 0;
+}
+
+body {
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	color: var(--texto-primario);
+	text-align: center;
+	line-height: 1.6;
+	background-color: var(--fondo-suave);
+}
+
+header, main {
+	padding: 1rem;
+}
+
+main {
+	max-width: 900px;
+	margin: 0 auto;
+}
+
+ul {
+	display: inline-block;
+	text-align: left;
+}
+
+h1 {
+	color: var(--verde-claro);
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+	margin: 0.5rem 0;
+}
+
+h2, p, li {
+	color: var(--texto-primario);
+}
+
